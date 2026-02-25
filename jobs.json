@@ -1,0 +1,952 @@
+[
+  {
+    "id": 1,
+    "title": "Senior Frontend Developer",
+    "company": "TechFlow Systems",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=TF&backgroundColor=6366f1",
+    "location": "San Francisco, CA",
+    "category": "Engineering",
+    "experience": "Senior",
+    "salary": "$140k - $180k",
+    "type": "Full-time",
+    "postedAt": "2 days ago",
+    "description": "We are looking for an expert in React and Tailwind CSS to lead our frontend team in building high-performance web applications.",
+    "requirements": [
+      "5+ years of experience with modern JS frameworks",
+      "Expert knowledge of CSS/Tailwind",
+      "Experience with state management (Redux/Zustand)",
+      "Strong UI/UX sensibility"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Product Designer",
+    "company": "CreativePulse",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=CP&backgroundColor=ec4899",
+    "location": "Remote",
+    "category": "Design",
+    "experience": "Mid-level",
+    "salary": "$90k - $120k",
+    "type": "Full-time",
+    "postedAt": "5 hours ago",
+    "description": "Join our design squad to create beautiful and intuitive interfaces for our global user base. You'll own the design process from ideation to handoff.",
+    "requirements": [
+      "3+ years of product design experience",
+      "Proficiency in Figma and Adobe Creative Suite",
+      "Portfolio demonstrating strong visual and interaction design",
+      "Experience with design systems"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Marketing Manager",
+    "company": "GrowthLoop",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=GL&backgroundColor=10b981",
+    "location": "New York, NY",
+    "category": "Marketing",
+    "experience": "Senior",
+    "salary": "$110k - $150k",
+    "type": "Contract",
+    "postedAt": "1 day ago",
+    "description": "Lead our growth initiatives across multiple channels. We need a data-driven marketer who knows how to scale user acquisition efficiently.",
+    "requirements": [
+      "4+ years in digital marketing",
+      "Experience with Paid Social and SEM",
+      "Strong analytical skills (SQL is a plus)",
+      "Creative mindset for campaign development"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Backend Engineer (Go)",
+    "company": "DataSync",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=DS&backgroundColor=3b82f6",
+    "location": "Austin, TX",
+    "category": "Engineering",
+    "experience": "Mid-level",
+    "salary": "$130k - $160k",
+    "type": "Full-time",
+    "postedAt": "3 days ago",
+    "description": "Scale our data processing pipeline using Go and Kubernetes. You'll be working on low-latency systems that handle millions of requests.",
+    "requirements": [
+      "3+ years of Go experience",
+      "Strong understanding of microservices architecture",
+      "Experience with PostgreSQL and Redis",
+      "Familiarity with Cloud providers (AWS/GCP)"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Junior UX Researcher",
+    "company": "InsightLab",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=IL&backgroundColor=f59e0b",
+    "location": "London, UK",
+    "category": "Design",
+    "experience": "Entry-level",
+    "salary": "£35k - £45k",
+    "type": "Full-time",
+    "postedAt": "1 week ago",
+    "description": "Help us understand our users better. You'll assist in conducting interviews, usability tests, and synthesizing research findings.",
+    "requirements": [
+      "Degree in Psychology, HCI, or related field",
+      "Strong communication and empathy",
+      "Basic understanding of research methodologies",
+      "Eagerness to learn and grow"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "HR Specialist",
+    "company": "PeopleFirst",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=PF&backgroundColor=6b7280",
+    "location": "Chicago, IL",
+    "category": "HR",
+    "experience": "Mid-level",
+    "salary": "$70k - $90k",
+    "type": "Full-time",
+    "postedAt": "4 days ago",
+    "description": "Manage our recruitment and employee engagement programs. We pride ourselves on our workplace culture and need someone to nurture it.",
+    "requirements": [
+      "2+ years in HR or Recruitment",
+      "Excellent interpersonal skills",
+      "Experience with ATS software",
+      "Knowledge of labor laws"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "DevOps Engineer",
+    "company": "CloudScale",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=CS&backgroundColor=8b5cf6",
+    "location": "Remote",
+    "category": "Engineering",
+    "experience": "Senior",
+    "salary": "$150k - $190k",
+    "type": "Full-time",
+    "postedAt": "12 hours ago",
+    "description": "Modernize our infrastructure using IaC and CI/CD best practices. We are moving to a fully serverless architecture.",
+    "requirements": [
+      "5+ years in DevOps/SRE",
+      "Expertise in Terraform and GitHub Actions",
+      "Advanced knowledge of Kubernetes",
+      "Security-first mindset"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Social Media Strategist",
+    "company": "ViralVibe",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=VV&backgroundColor=f43f5e",
+    "location": "Los Angeles, CA",
+    "category": "Marketing",
+    "experience": "Entry-level",
+    "salary": "$55k - $75k",
+    "type": "Contract",
+    "postedAt": "2 days ago",
+    "description": "Create engaging content and manage our community across TikTok, Instagram, and Twitter. Stay ahead of trends.",
+    "requirements": [
+      "Passionate about social media trends",
+      "Experience with video editing (CapCut/Premiere)",
+      "Strong copywriting skills",
+      "Ability to work in a fast-paced environment"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "AI Research Scientist",
+    "company": "NeuralFront",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=NF&backgroundColor=8b5cf6",
+    "location": "San Francisco, CA",
+    "category": "Engineering",
+    "experience": "Senior",
+    "salary": "$180k - $250k",
+    "type": "Full-time",
+    "postedAt": "1 day ago",
+    "description": "Develop cutting-edge machine learning models for natural language understanding and computer vision tasks.",
+    "requirements": [
+      "PhD in Computer Science or related field",
+      "Experience with PyTorch or TensorFlow",
+      "Published research in top-tier AI conferences",
+      "Expert knowledge of Transformer architectures"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Customer Success Lead",
+    "company": "SaaSFlow",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=SF&backgroundColor=10b981",
+    "location": "Remote",
+    "category": "Others",
+    "experience": "Mid-level",
+    "salary": "$80k - $110k",
+    "type": "Full-time",
+    "postedAt": "4 hours ago",
+    "description": "Build and maintain strong relationships with our enterprise clients, ensuring they get the most value out of our platform.",
+    "requirements": [
+      "3+ years in Customer Success or Account Management",
+      "Excellent communication and problem-solving skills",
+      "Experience with CRM tools (Salesforce/HubSpot)",
+      "Ability to drive product adoption"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Cybersecurity Analyst",
+    "company": "SecureNet",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=SN&backgroundColor=ef4444",
+    "location": "Washington, D.C.",
+    "category": "Engineering",
+    "experience": "Mid-level",
+    "salary": "$100k - $140k",
+    "type": "Full-time",
+    "postedAt": "3 days ago",
+    "description": "Protect our infrastructure and user data from evolving cyber threats. Monitor systems for vulnerabilities and respond to security incidents.",
+    "requirements": [
+      "Experience with network security and ethical hacking",
+      "Knowledge of SIEM tools and firewalls",
+      "Industry certifications (CISSP, CEH)",
+      "Strong analytical and forensics skills"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "UI Developer",
+    "company": "DesignFirst",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=DF&backgroundColor=f59e0b",
+    "location": "Austin, TX",
+    "category": "Design",
+    "experience": "Mid-level",
+    "salary": "$95k - $130k",
+    "type": "Full-time",
+    "postedAt": "6 hours ago",
+    "description": "Bridge the gap between design and engineering. Implement pixel-perfect interfaces using modern CSS and React.",
+    "requirements": [
+      "Strong proficiency in HTML/CSS/JS",
+      "Experience with Framer Motion or GSAP",
+      "Eye for detail and design aesthetics",
+      "Familiarity with Figma"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Data Analyst",
+    "company": "Insightful",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=IN&backgroundColor=3b82f6",
+    "location": "Chicago, IL",
+    "category": "Finance",
+    "experience": "Entry-level",
+    "salary": "$65k - $85k",
+    "type": "Full-time",
+    "postedAt": "1 week ago",
+    "description": "Extract insights from complex datasets to drive business decisions. Create visualizations and reports for stakeholders.",
+    "requirements": [
+      "Proficiency in SQL and Python/R",
+      "Experience with Tableau or Power BI",
+      "Strong statistical background",
+      "Good communication skills"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Full Stack Developer",
+    "company": "AppForge",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=AF&backgroundColor=6366f1",
+    "location": "Remote",
+    "category": "Engineering",
+    "experience": "Mid-level",
+    "salary": "$120k - $160k",
+    "type": "Full-time",
+    "postedAt": "2 days ago",
+    "description": "Build end-to-end features for our mobile and web applications. Work across the entire stack from database to UI.",
+    "requirements": [
+      "Experience with Node.js and React",
+      "Knowledge of NoSQL and SQL databases",
+      "Familiarity with cloud services (AWS/Firebase)",
+      "Agile development experience"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Content Writer",
+    "company": "StoryTellers",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=ST&backgroundColor=ec4899",
+    "location": "Remote",
+    "category": "Marketing",
+    "experience": "Entry-level",
+    "salary": "$45k - $60k",
+    "type": "Freelance",
+    "postedAt": "5 days ago",
+    "description": "Create compelling blog posts, whitepapers, and social media content for our diverse client base.",
+    "requirements": [
+      "Excellent writing and editing skills",
+      "Ability to research complex topics",
+      "Knowledge of SEO best practices",
+      "Portfolio of published work"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "Financial Analyst",
+    "company": "CapitalTrust",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=CT&backgroundColor=0f172a",
+    "location": "New York, NY",
+    "category": "Finance",
+    "experience": "Senior",
+    "salary": "$130k - $170k",
+    "type": "Full-time",
+    "postedAt": "2 days ago",
+    "description": "Lead financial planning and analysis initiatives. Provide strategic recommendations based on market trends and company performance.",
+    "requirements": [
+      "5+ years in finance or investment banking",
+      "Strong financial modeling skills",
+      "CFA or MBA highly preferred",
+      "Expert knowledge of Excel and Bloomberg"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Mobile App Developer (Flutter)",
+    "company": "SwiftApps",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=SA&backgroundColor=06b6d4",
+    "location": "Remote",
+    "category": "Engineering",
+    "experience": "Mid-level",
+    "salary": "$110k - $150k",
+    "type": "Full-time",
+    "postedAt": "1 day ago",
+    "description": "Develop high-performance cross-platform mobile applications using Flutter and Dart.",
+    "requirements": [
+      "2+ years of Flutter development experience",
+      "Strong knowledge of State Management (Bloc/Riverpod)",
+      "Experience with Firebase integration",
+      "Ability to write clean, maintainable code"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "Operations Manager",
+    "company": "LogiScale",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=LS&backgroundColor=f97316",
+    "location": "Dallas, TX",
+    "category": "Others",
+    "experience": "Senior",
+    "salary": "$90k - $130k",
+    "type": "Full-time",
+    "postedAt": "3 days ago",
+    "description": "Oversee day-to-day operations and improve organizational processes to scale our logistics network.",
+    "requirements": [
+      "5+ years in operations or supply chain management",
+      "Proven leadership experience",
+      "Strong analytical and strategic planning skills",
+      "Experience with ERP systems"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Graphic Designer",
+    "company": "PixelPerfect",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=PP&backgroundColor=8b5cf6",
+    "location": "Remote",
+    "category": "Design",
+    "experience": "Entry-level",
+    "salary": "$50k - $70k",
+    "type": "Full-time",
+    "postedAt": "12 hours ago",
+    "description": "Create stunning visual assets for our marketing campaigns, social media, and product interfaces.",
+    "requirements": [
+      "Proficiency in Adobe Photoshop and Illustrator",
+      "Strong portfolio of creative work",
+      "Understanding of typography and color theory",
+      "Ability to follow brand guidelines"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Sales Executive",
+    "company": "GrowthForce",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=GF&backgroundColor=10b981",
+    "location": "Remote",
+    "category": "Marketing",
+    "experience": "Mid-level",
+    "salary": "$60k - $90k + Commission",
+    "type": "Full-time",
+    "postedAt": "6 hours ago",
+    "description": "Identify new business opportunities and close deals with prospective clients. Drive revenue growth for our B2B platform.",
+    "requirements": [
+      "2+ years in B2B sales",
+      "Excellent negotiation and communication skills",
+      "Goal-oriented mindset",
+      "Experience with CRM software"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "QA Automation Engineer",
+    "company": "TestLink",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=TL&backgroundColor=ef4444",
+    "location": "Austin, TX",
+    "category": "Engineering",
+    "experience": "Mid-level",
+    "salary": "$110k - $145k",
+    "type": "Full-time",
+    "postedAt": "2 days ago",
+    "description": "Design and implement automated test suites to ensure the quality and reliability of our software products.",
+    "requirements": [
+      "Experience with Selenium, Cypress, or Playwright",
+      "Strong knowledge of testing methodologies",
+      "Proficiency in a programming language (Java/Python/JS)",
+      "Experience with CI/CD integration"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Project Manager",
+    "company": "InnoLead",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=IL&backgroundColor=f59e0b",
+    "location": "Remote",
+    "category": "Others",
+    "experience": "Senior",
+    "salary": "$120k - $160k",
+    "type": "Full-time",
+    "postedAt": "1 day ago",
+    "description": "Lead cross-functional teams to deliver complex projects on time and within budget. Manage stakeholders and mitigate risks.",
+    "requirements": [
+      "5+ years of project management experience",
+      "PMP or Agile certification (CSM)",
+      "Excellent organizational and leadership skills",
+      "Experience with project management tools (Jira/Asana)"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Cloud Architect",
+    "company": "SkyHigh Systems",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=SH&backgroundColor=3b82f6",
+    "location": "Seattle, WA",
+    "category": "Engineering",
+    "experience": "Senior",
+    "salary": "$170k - $220k",
+    "type": "Full-time",
+    "postedAt": "4 days ago",
+    "description": "Design and oversee our cloud infrastructure strategy. Ensure scalability, security, and cost-efficiency across multiple cloud providers.",
+    "requirements": [
+      "8+ years in IT infrastructure/architecture",
+      "Expert knowledge of AWS, Azure, or GCP",
+      "Experience with infrastructure as code (Terraform)",
+      "Strong understanding of cloud-native patterns"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Video Editor",
+    "company": "MediaStream",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=MS&backgroundColor=f43f5e",
+    "location": "Los Angeles, CA",
+    "category": "Design",
+    "experience": "Entry-level",
+    "salary": "$55k - $75k",
+    "type": "Contract",
+    "postedAt": "1 week ago",
+    "description": "Edit high-quality video content for our YouTube channel, social media, and promotional materials.",
+    "requirements": [
+      "Proficiency in Adobe Premiere Pro and After Effects",
+      "Creative storytelling skills",
+      "Ability to work with tight deadlines",
+      "Portfolio of video projects"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Legal Counsel",
+    "company": "LawDirect",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=LD&backgroundColor=0f172a",
+    "location": "Chicago, IL",
+    "category": "Others",
+    "experience": "Senior",
+    "salary": "$140k - $190k",
+    "type": "Full-time",
+    "postedAt": "3 days ago",
+    "description": "Provide legal guidance on corporate matters, contracts, and regulatory compliance. Protect the company's interests in legal disputes.",
+    "requirements": [
+      "J.D. degree and active Bar membership",
+      "5+ years of experience in corporate law",
+      "Strong research and analytical skills",
+      "Excellent written and verbal communication"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Blockchain Developer",
+    "company": "CryptoForge",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=CF&backgroundColor=fbbf24",
+    "location": "Remote",
+    "category": "Engineering",
+    "experience": "Mid-level",
+    "salary": "$130k - $180k",
+    "type": "Full-time",
+    "postedAt": "2 days ago",
+    "description": "Develop and deploy smart contracts and decentralized applications on Ethereum and other blockchain platforms.",
+    "requirements": [
+      "Proficiency in Solidity and Javascript",
+      "Strong understanding of blockchain fundamentals",
+      "Experience with Web3.js or Ethers.js",
+      "Knowledge of DeFi protocols"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "Medical Technologist",
+    "company": "HealthFirst Diagnostics",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=HF&backgroundColor=0284c7",
+    "location": "Boston, MA",
+    "category": "Others",
+    "experience": "Mid-level",
+    "salary": "$75k - $95k",
+    "type": "Full-time",
+    "postedAt": "5 hours ago",
+    "description": "Perform complex medical laboratory tests for diagnosis, treatment, and prevention of diseases.",
+    "requirements": [
+      "Bachelor's degree in Medical Technology or related field",
+      "ASCP certification required",
+      "Strong attention to detail",
+      "Experience with automated lab equipment"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "E-learning Specialist",
+    "company": "EduTech Global",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=ET&backgroundColor=f97316",
+    "location": "Remote",
+    "category": "Others",
+    "experience": "Entry-level",
+    "salary": "$55k - $75k",
+    "type": "Contract",
+    "postedAt": "1 day ago",
+    "description": "Design and develop engaging online learning modules and instructional materials for diverse audiences.",
+    "requirements": [
+      "Degree in Education or Instructional Design",
+      "Proficiency in Articulate Storyline or Adobe Captivate",
+      "Excellent communication skills",
+      "Knowledge of LMS platforms"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Supply Chain Analyst",
+    "company": "GlobalLogistics",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=GL&backgroundColor=475569",
+    "location": "Houston, TX",
+    "category": "Finance",
+    "experience": "Mid-level",
+    "salary": "$85k - $115k",
+    "type": "Full-time",
+    "postedAt": "2 days ago",
+    "description": "Analyze and optimize our supply chain operations to improve efficiency and reduce costs.",
+    "requirements": [
+      "Strong analytical skills and proficiency in Excel/SQL",
+      "Experience with supply chain optimization software",
+      "Knowledge of international trade regulations",
+      "Bachelor's degree in Supply Chain or Finance"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Product Marketing Manager",
+    "company": "InnoSoft",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=IS&backgroundColor=6366f1",
+    "location": "Remote",
+    "category": "Marketing",
+    "experience": "Senior",
+    "salary": "$125k - $165k",
+    "type": "Full-time",
+    "postedAt": "4 days ago",
+    "description": "Lead product launches and develop marketing strategies that resonate with our target audience.",
+    "requirements": [
+      "5+ years in product marketing",
+      "Proven track record of successful product launches",
+      "Strong strategic thinking and story-telling skills",
+      "Experience with market research and competitor analysis"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "HR Business Partner",
+    "company": "PeopleWise",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=PW&backgroundColor=8b5cf6",
+    "location": "Seattle, WA",
+    "category": "HR",
+    "experience": "Senior",
+    "salary": "$110k - $150k",
+    "type": "Full-time",
+    "postedAt": "1 week ago",
+    "description": "Partner with business leaders to align HR strategies with organizational goals and drive employee engagement.",
+    "requirements": [
+      "PHR/SPHR certification highly preferred",
+      "Excellent conflict resolution and mediation skills",
+      "Strong understanding of employment laws",
+      "Proven leadership experience in HR"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Network Engineer",
+    "company": "NetConnect",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=NC&backgroundColor=0f172a",
+    "location": "Denver, CO",
+    "category": "Engineering",
+    "experience": "Mid-level",
+    "salary": "$95k - $130k",
+    "type": "Full-time",
+    "postedAt": "3 days ago",
+    "description": "Design and maintain our enterprise-level network infrastructure to ensure high availability and security.",
+    "requirements": [
+      "CCNA/CCNP certification preferred",
+      "Experience with Cisco/Juniper networking equipment",
+      "Strong understanding of TCP/IP and network protocols",
+      "Knowledge of network security best practices"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "UX Designer",
+    "company": "UserFlow Studio",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=UF&backgroundColor=ec4899",
+    "location": "San Francisco, CA",
+    "category": "Design",
+    "experience": "Mid-level",
+    "salary": "$100k - $140k",
+    "type": "Full-time",
+    "postedAt": "6 hours ago",
+    "description": "Conduct user research and create intuitive user experiences that solve complex problems.",
+    "requirements": [
+      "3+ years of experience in UX design",
+      "Proficiency in Figma and user research tools",
+      "Strong portfolio demonstrating UX process and outcomes",
+      "Excellent communication and collaboration skills"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Accountant",
+    "company": "FinancialServices Corp",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=FS&backgroundColor=10b981",
+    "location": "Chicago, IL",
+    "category": "Finance",
+    "experience": "Entry-level",
+    "salary": "$60k - $80k",
+    "type": "Full-time",
+    "postedAt": "2 days ago",
+    "description": "Manage financial records, prepare reports, and ensure compliance with accounting standards.",
+    "requirements": [
+      "CPA or progress towards CPA highly preferred",
+      "Strong understanding of GAAP",
+      "Proficiency in accounting software (NetSuite/Sage)",
+      "Excellent attention to detail"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "System Administrator",
+    "company": "ITPro Solutions",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=IT&backgroundColor=3b82f6",
+    "location": "Atlanta, GA",
+    "category": "Engineering",
+    "experience": "Mid-level",
+    "salary": "$85k - $115k",
+    "type": "Full-time",
+    "postedAt": "5 days ago",
+    "description": "Maintain and manage our server infrastructure to ensure optimal performance and security.",
+    "requirements": [
+      "Experience with Linux and Windows server administration",
+      "Knowledge of virtualization technologies (VMware/KVM)",
+      "Familiarity with containerization (Docker/Kubernetes)",
+      "Strong troubleshooting skills"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Copywriter",
+    "company": "BrandVoice",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=BV&backgroundColor=f43f5e",
+    "location": "Remote",
+    "category": "Marketing",
+    "experience": "Mid-level",
+    "salary": "$65k - $90k",
+    "type": "Freelance",
+    "postedAt": "1 day ago",
+    "description": "Create compelling copy for advertisements, marketing campaigns, and brand storytelling.",
+    "requirements": [
+      "3+ years of experience in copywriting",
+      "Strong portfolio of creative work",
+      "Excellent writing and editing skills",
+      "Ability to understand and adapt to different brand voices"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Business Analyst",
+    "company": "StrategyConsult LLC",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=SC&backgroundColor=0f172a",
+    "location": "New York, NY",
+    "category": "Finance",
+    "experience": "Senior",
+    "salary": "$120k - $160k",
+    "type": "Full-time",
+    "postedAt": "3 days ago",
+    "description": "Analyze business processes and provide data-driven recommendations to improve organizational performance.",
+    "requirements": [
+      "5+ years in business analysis or related field",
+      "Excellent analytical and problem-solving skills",
+      "Strong communication and stakeholder management skills",
+      "Experience with data analysis tools (SQL/Excel/Power BI)"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Front Office Manager",
+    "company": "GrandPlaza Hotel",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=GP&backgroundColor=fbbf24",
+    "location": "Miami, FL",
+    "category": "Others",
+    "experience": "Mid-level",
+    "salary": "$55k - $75k",
+    "type": "Full-time",
+    "postedAt": "4 days ago",
+    "description": "Oversee front office operations and ensure exceptional guest service experiences.",
+    "requirements": [
+      "3+ years in hotel management",
+      "Excellent communication and interpersonal skills",
+      "Proven leadership and team management skills",
+      "Experience with property management systems"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Research Assistant",
+    "company": "University Research Lab",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=UR&backgroundColor=475569",
+    "location": "Philadelphia, PA",
+    "category": "Others",
+    "experience": "Entry-level",
+    "salary": "$40k - $55k",
+    "type": "Temporary",
+    "postedAt": "1 week ago",
+    "description": "Assist lead researchers in conducting experiments, collecting data, and preparing publications.",
+    "requirements": [
+      "Degree in related scientific field",
+      "Excellent research and analytical skills",
+      "Proficiency in statistical software (SPSS/R)",
+      "Strong attention to detail"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Sales Representative",
+    "company": "DirectConnect",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=DC&backgroundColor=10b981",
+    "location": "Phoenix, AZ",
+    "category": "Marketing",
+    "experience": "Entry-level",
+    "salary": "$45k - $60k + Commission",
+    "type": "Full-time",
+    "postedAt": "5 hours ago",
+    "description": "Identify potential leads and build relationships with clients to drive sales growth.",
+    "requirements": [
+      "Excellent communication and negotiation skills",
+      "Goal-oriented and self-motivated",
+      "Experience with CRM software helpful",
+      "Ability to work in a fast-paced environment"
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Cloud Security Engineer",
+    "company": "CloudGuard",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=CG&backgroundColor=ef4444",
+    "location": "Remote",
+    "category": "Engineering",
+    "experience": "Senior",
+    "salary": "$160k - $210k",
+    "type": "Full-time",
+    "postedAt": "1 day ago",
+    "description": "Secure our multi-cloud infrastructure and implement automated security controls.",
+    "requirements": [
+      "5+ years cloud security experience",
+      "Expertise in AWS/Azure/GCP security",
+      "Knowledge of DevSecOps practices",
+      "Certifications like CISSP or CCSP"
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Social Media Manager",
+    "company": "TrendSetters",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=TS&backgroundColor=ec4899",
+    "location": "Remote",
+    "category": "Marketing",
+    "experience": "Mid-level",
+    "salary": "$70k - $95k",
+    "type": "Full-time",
+    "postedAt": "3 hours ago",
+    "description": "Develop and execute social media strategies across all major platforms to build brand awareness.",
+    "requirements": [
+      "3+ years social media management",
+      "Strong understanding of platform algorithms",
+      "Excellent creative writing skills",
+      "Experience with analytics tools"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "UX Researcher",
+    "company": "UserInsights",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=UI&backgroundColor=8b5cf6",
+    "location": "Remote",
+    "category": "Design",
+    "experience": "Mid-level",
+    "salary": "$95k - $125k",
+    "type": "Full-time",
+    "postedAt": "2 days ago",
+    "description": "Plan and conduct user research to inform product strategy and design decisions.",
+    "requirements": [
+      "Experience with qualitative and quantitative methods",
+      "Strong synthesis and storytelling skills",
+      "Degree in HCI, Psychology, or related field",
+      "Portfolio of research case studies"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Financial Controller",
+    "company": "PrecisionFinance",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=PF&backgroundColor=0f172a",
+    "location": "Dallas, TX",
+    "category": "Finance",
+    "experience": "Senior",
+    "salary": "$140k - $180k",
+    "type": "Full-time",
+    "postedAt": "1 week ago",
+    "description": "Oversee all accounting and financial reporting operations for our growing fintech company.",
+    "requirements": [
+      "8+ years accounting experience",
+      "CPA required",
+      "Experience in high-growth startups preferred",
+      "Strong leadership and management skills"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "Technical Writer",
+    "company": "DevDocs",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=DD&backgroundColor=475569",
+    "location": "Remote",
+    "category": "Engineering",
+    "experience": "Mid-level",
+    "salary": "$80k - $110k",
+    "type": "Full-time",
+    "postedAt": "4 days ago",
+    "description": "Create clear and comprehensive documentation for developers using our API and platform.",
+    "requirements": [
+      "Experience writing developer-facing content",
+      "Ability to read and understand code (JS/Python/etc.)",
+      "Knowledge of Markdown and static site generators",
+      "Portfolio of technical writing samples"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Customer Success Manager",
+    "company": "ClientFocus",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=CF&backgroundColor=10b981",
+    "location": "Remote",
+    "category": "Others",
+    "experience": "Mid-level",
+    "salary": "$75k - $105k",
+    "type": "Full-time",
+    "postedAt": "6 hours ago",
+    "description": "Ensure our enterprise clients achieve their business goals using our software solutions.",
+    "requirements": [
+      "3+ years in CSM or account management",
+      "Strong relationship-building skills",
+      "Ability to drive product adoption and renewals",
+      "Excellent communication skills"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "Web Developer (React/Node)",
+    "company": "StackBuilders",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=SB&backgroundColor=6366f1",
+    "location": "Chicago, IL",
+    "category": "Engineering",
+    "experience": "Mid-level",
+    "salary": "$115k - $150k",
+    "type": "Full-time",
+    "postedAt": "2 days ago",
+    "description": "Develop and maintain web applications using the MERN stack with a focus on performance.",
+    "requirements": [
+      "Experience with React and Node.js",
+      "Strong understanding of REST APIs",
+      "Knowledge of state management libraries",
+      "Familiarity with modern deployment workflows"
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Operations Coordinator",
+    "company": "SwiftOps",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=SO&backgroundColor=f59e0b",
+    "location": "Houston, TX",
+    "category": "Others",
+    "experience": "Entry-level",
+    "salary": "$50k - $70k",
+    "type": "Full-time",
+    "postedAt": "1 day ago",
+    "description": "Support day-to-day operations and administrative tasks to ensure smooth business functioning.",
+    "requirements": [
+      "Strong organizational skills",
+      "Proficiency in office productivity tools",
+      "Ability to multitask and prioritize",
+      "Excellent attention to detail"
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Performance Marketer",
+    "company": "AdScale",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=AS&backgroundColor=06b6d4",
+    "location": "Remote",
+    "category": "Marketing",
+    "experience": "Mid-level",
+    "salary": "$90k - $130k",
+    "type": "Full-time",
+    "postedAt": "3 days ago",
+    "description": "Manage and optimize paid acquisition channels across Google, Meta, and LinkedIn.",
+    "requirements": [
+      "3+ years managing significant ad budgets",
+      "Deep understanding of tracking and attribution",
+      "Strong analytical and Excel skills",
+      "Creative mindset for ad testing"
+    ]
+  },
+  {
+    "id": 50,
+    "title": "Legal Assistant",
+    "company": "Juridica",
+    "logo": "https://api.dicebear.com/7.x/initials/svg?seed=JA&backgroundColor=0f172a",
+    "location": "New York, NY",
+    "category": "Others",
+    "experience": "Entry-level",
+    "salary": "$55k - $75k",
+    "type": "Full-time",
+    "postedAt": "2 days ago",
+    "description": "Provide administrative and legal support to our team of attorneys.",
+    "requirements": [
+      "Paralegal certificate or equivalent experience",
+      "Excellent research and writing skills",
+      "Knowledge of legal terminology and procedures",
+      "Strong organizational abilities"
+    ]
+  }
+]
